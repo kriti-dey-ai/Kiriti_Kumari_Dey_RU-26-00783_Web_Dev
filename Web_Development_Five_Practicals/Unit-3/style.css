@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #eaf2f6; color: #17324d; font: 16px/1.5 system-ui, sans-serif; }
+.card { display: flex; align-items: center; gap: 24px; max-width: 650px; margin: 24px; padding: 24px; border: 2px solid #a6c8d1; border-radius: 18px; background: white; box-shadow: 0 8px 24px #17324d18; transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 12px 30px #17324d30; }
+.card img { width: 160px; height: 190px; object-fit: cover; border-radius: 12px; }
+h1 { margin: 4px 0; } p { margin: 6px 0; } .tag { font-size: .75rem; letter-spacing: .12em; font-weight: 700; color: #176a77; }
+@media (max-width: 520px) { .card { flex-direction: column; text-align: center; } }

@@ -1,0 +1,5 @@
+* { box-sizing: border-box; } body { margin: 0; background: #edf3f7; color: #17324d; font: 16px/1.6 system-ui, sans-serif; }
+header { background: #17324d; color: white; padding: 16px 5%; } header a { color: white; } main { max-width: 900px; margin: auto; padding: 20px; }
+section { margin: 16px 0; padding: 22px; background: white; border: 1px solid #cbd8e4; border-radius: 14px; }
+.hero { display: flex; align-items: center; gap: 28px; } .hero img { width: 150px; height: 175px; object-fit: cover; border-radius: 12px; }
+h1, h2 { margin: 0 0 8px; line-height: 1.2; } @media(max-width: 560px) { .hero { flex-direction: column; align-items: flex-start; } main { padding: 10px; } }
